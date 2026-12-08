@@ -42,6 +42,7 @@
 | [0238-product-of-array-except-self](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0485-max-consecutive-ones) |
 | [0525-contiguous-array](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0540-single-element-in-a-sorted-array) |
@@ -87,6 +88,7 @@
 | [0169-majority-element](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0560-subarray-sum-equals-k) |
@@ -112,17 +114,20 @@
 | [0169-majority-element](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0347-top-k-frequent-elements) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0240-search-a-2d-matrix-ii) |
+| [0347-top-k-frequent-elements](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0229-majority-element-ii) |
+| [0347-top-k-frequent-elements](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0347-top-k-frequent-elements) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Dynamic Programming
 |  |
@@ -228,4 +233,16 @@
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0904-fruit-into-baskets) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
