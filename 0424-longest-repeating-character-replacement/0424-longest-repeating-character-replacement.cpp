@@ -1,21 +1,22 @@
 class Solution {
 public:
     int characterReplacement(string s, int k) {
-        
-        int n = s.size();
-        unordered_map<char,int>mp;
-        int maxi=0;
-        int st=0;
-        int maxfreq =  0;
-        for(int ed = 0 ; ed<n; ed++){
-           mp[s[ed]]++;
-           maxfreq = max(maxfreq,mp[s[ed]]);  //max frequency
-            while((ed-st+1) - maxfreq > k){   //if window size - max frequency > k matlab usme diffrent element jada ho gaye hai 
-                mp[s[st]]--;     //ham window ko chota karte hai taki sahi ho sake 
+         int n = s.size();
+         int st =0;
+         int ed = 0;
+         int freq[26] = {0};
+         int maxfreq = 0;
+         int maxsize = 0;
+         while(ed<n){
+           freq[s[ed] - 'A']++;
+            maxfreq = max(maxfreq, freq[s[ed] - 'A']);
+           
+            while(ed-st+1 - maxfreq > k){
+                freq[s[st] - 'A']--;
                 st++;
-            }
-            maxi = max(maxi,ed-st+1);
-        }
-        return maxi;
+            } maxsize = max(maxsize , ed-st+1);
+             ed++;
+         }
+       return maxsize;
     }
 };
