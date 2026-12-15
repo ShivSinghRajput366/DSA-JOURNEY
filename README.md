@@ -183,6 +183,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0424-longest-repeating-character-replacement) |
@@ -193,12 +194,14 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0234-palindrome-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Linked List
