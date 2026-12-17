@@ -1,20 +1,25 @@
 class Solution {
 public:
     int totalFruit(vector<int>& fruits) {
-        unordered_map<int,int> mp;
-        int st = 0;
+        unordered_map<int,int>mp;
+        int st=0,ed=0;
         int n = fruits.size();
-        int maxi = 0 ; 
-        for(int ed = 0; ed<n; ed++){  //window me max two distinct element ho sakte hai
-            mp[fruits[ed]]++;   
-            while(mp.size()>2){   //agar window me 2 se jada distinct elementaye toh st++ untill only two left
-                mp[fruits[st]]--;  
-                if(mp[fruits[st]] == 0){ //map se hatate jao jaise jaise st aage badh raha hai
-                  mp.erase(fruits[st]);
-              }
-                st++;  
-            }
-            maxi = max(maxi,ed-st+1); //maxi nikalte ja 
-        } return maxi;
+        int maxi = 0;
+        while(ed<n){
+
+             mp[fruits[ed]]++;  //ham sirf do tarah ke hi frruits collect kar sakte hai toh ham sabki freq count karenge
+             if(mp.size()>2){ //jaise hi freq 2 se jada hui
+                while(mp.size()>2){
+                    mp[fruits[st]]--; //st badhao tab tak jab tak ek element puri tarah bahar na nikal na jaye 
+                if(mp[fruits[st]]==0){
+                    mp.erase(fruits[st]); //fir uss element ko puri tarahh eras kar do 
+                }
+                     st++;
+                }
+                   
+                }
+              maxi = max(maxi , ed-st+1); //maxi ka count lete jao
+             ed++; }
+         return maxi;
     }
 };
