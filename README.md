@@ -84,6 +84,7 @@
 | [0001-two-sum](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0160-intersection-of-two-linked-lists) |
@@ -189,6 +190,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0020-valid-parentheses) |
+| [0076-minimum-window-substring](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0076-minimum-window-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0424-longest-repeating-character-replacement) |
@@ -239,6 +241,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/ShivSinghRajput366/DSA-JOURNEY/tree/master/1004-max-consecutive-ones-iii) |
